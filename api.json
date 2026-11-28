@@ -39,6 +39,13 @@
       "searchable": 0
     },
     {
+      "key": "助手py",
+      "name": "py｜助手",
+      "type": 3,
+      "api": "./lib/PY助手.py"
+    },
+
+    {
       "key": "热播影视",
       "name": "热播｜ APP",
       "type": 3,
