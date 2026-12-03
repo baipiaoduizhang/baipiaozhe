@@ -39,13 +39,6 @@
       "searchable": 0
     },
     {
-      "key": "助手py",
-      "name": "py｜助手",
-      "type": 3,
-      "api": "./lib/PY助手.py"
-    },
-
-    {
       "key": "热播影视",
       "name": "热播｜ APP",
       "type": 3,
@@ -442,6 +435,18 @@
       "jar": "./lib/柠檬.jar",
       "ext": "7lj763gg402i7942503g839jg74h8h88highi40799jh6i6k454419l0l5184k0g549h0kg2i01i838i2h42g891lgg1"
     },
+     {
+      "name": "瓜子｜蓝光已修复",
+      "key": "Guazi",
+      "type": 3,
+      "jar": "./lib/afff07ba-f997-427e-a4af-f4ccad891f78.png",
+      "api": "csp_GuaziAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "Guazi"
+    },
+
     {
       "key": "py_6v",
       "name": "蓝光｜秒播",
@@ -453,18 +458,7 @@
       "filterable": 1,
       "playerType": 2
     },
-    {
-      "key": "瓜子影视",
-      "name": "瓜子｜蓝光",
-      "type": 3,
-      "api": "./lib/云.py",
-      "searchable": 1,
-      "changeable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "playerType": 2
-    },
-    {
+     {
       "key": "蓝鹰",
       "name": "蓝鹰｜蓝光",
       "type": 3,
@@ -945,13 +939,7 @@
       "type": 3,
       "api": "csp_Duboku"
     },
-    {
-      "key": "瓜子影视",
-      "name": "瓜子｜ 影视",
-      "type": 3,
-      "api": "csp_Gz360"
-    },
-    {
+     {
       "key": "厂长影视",
       "name": "厂长 ｜ 影视",
       "type": 3,
