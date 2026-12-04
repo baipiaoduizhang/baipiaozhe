@@ -121,19 +121,7 @@
       "type": 3,
       "api": "https://13395.kstore.space/%E5%BD%B1%E8%A7%86%E4%BB%93/%5B4K%5D%E7%89%87%E5%B8%9D.py"
     },
-    {
-      "key": "影探聚py",
-      "name": "影探聚合黑大帅｜4k",
-      "type": 3,
-      "api": "./lib/影探聚合增加解析-黑大帅.py"
-    },
-   {
-      "key": "影聚py",
-      "name": "影果｜4k",
-      "type": 3,
-      "api": "./lib/影探+红果合并.py"
-    },
-    {
+      {
       "key": "云播",
       "name": "云播｜4k",
       "type": 3,
@@ -435,20 +423,14 @@
       "jar": "./lib/柠檬.jar",
       "ext": "7lj763gg402i7942503g839jg74h8h88highi40799jh6i6k454419l0l5184k0g549h0kg2i01i838i2h42g891lgg1"
     },
-     {
-      "name": "瓜子｜蓝光已修复",
-      "key": "Guazi",
+   {
+      "key": "瓜子影视",
+      "name": "瓜子 ｜影视已修复",
       "type": 3,
-      "jar": "./lib/afff07ba-f997-427e-a4af-f4ccad891f78.png",
-      "api": "csp_GuaziAmns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": "Guazi"
+      "api": "csp_Gz360"
     },
-
     {
-      "key": "py_6v",
+      "key": "py_6v2",
       "name": "蓝光｜秒播",
       "type": 3,
       "api": "./lib/py_4KVM.py",
