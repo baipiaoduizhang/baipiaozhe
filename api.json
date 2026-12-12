@@ -1,5 +1,5 @@
 {
-  "spider": "./baipiap1119.jar",
+  "spider": "./baipiao12112300.jar",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "logo": "",
   "notice": "【免费仅限测试用，请勿演示贩卖购买！提示:\n📢接口软件永远免费\n📢长期维护切勿贩卖请勿单独使用】",
@@ -121,7 +121,19 @@
       "type": 3,
       "api": "https://13395.kstore.space/%E5%BD%B1%E8%A7%86%E4%BB%93/%5B4K%5D%E7%89%87%E5%B8%9D.py"
     },
-      {
+    {
+      "key": "影探聚py",
+      "name": "影探聚合黑大帅｜4k",
+      "type": 3,
+      "api": "./lib/影探聚合增加解析-黑大帅.py"
+    },
+   {
+      "key": "影聚py",
+      "name": "影果｜4k",
+      "type": 3,
+      "api": "./lib/影探+红果合并.py"
+    },
+    {
       "key": "云播",
       "name": "云播｜4k",
       "type": 3,
@@ -423,14 +435,8 @@
       "jar": "./lib/柠檬.jar",
       "ext": "7lj763gg402i7942503g839jg74h8h88highi40799jh6i6k454419l0l5184k0g549h0kg2i01i838i2h42g891lgg1"
     },
-   {
-      "key": "瓜子影视",
-      "name": "瓜子 ｜影视已修复",
-      "type": 3,
-      "api": "csp_Gz360"
-    },
     {
-      "key": "py_6v2",
+      "key": "py_6v",
       "name": "蓝光｜秒播",
       "type": 3,
       "api": "./lib/py_4KVM.py",
@@ -440,7 +446,18 @@
       "filterable": 1,
       "playerType": 2
     },
-     {
+    {
+      "key": "瓜子影视",
+      "name": "瓜子｜蓝光",
+      "type": 3,
+      "api": "./lib/云.py",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
       "key": "蓝鹰",
       "name": "蓝鹰｜蓝光",
       "type": 3,
@@ -921,7 +938,26 @@
       "type": 3,
       "api": "csp_Duboku"
     },
-     {
+   {
+      "key": "瓜子影视",
+      "name": "瓜子｜ 影视",
+      "type": 3,
+      "api": "csp_Gz360",
+      "ext": {
+        "site": [
+          "https://sdapi.wjwyms.com",
+          "https://apinew.uozvr.com",
+          "https://api.w32z7vtd.com",
+          "https://apinew.qksov.com",
+          "https://apinew.qwepe.com",
+          "https://gzapi.45366fut.com",
+          "https://gzapi.n55zw7th.com",
+          "https://gzapi.tt9butrf.com",
+          "https://gzapi.unggfd5u.com"
+        ]
+      }
+    },
+    {
       "key": "厂长影视",
       "name": "厂长 ｜ 影视",
       "type": 3,
